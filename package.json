@@ -1,0 +1,1 @@
+{"author":"Dax (christianodakunha-cloud)","dependencies":{"ejs":"^3.1.10","express":"^4.19.2"},"description":"Dax's portfolio website — built with Node.js, Express and EJS.","engines":{"node":">=18"},"keywords":["portfolio","express","ejs","dax"],"license":"MIT","main":"server.js","name":"my-portfolio","scripts":{"start":"node server.js"},"version":"1.0.0"}
