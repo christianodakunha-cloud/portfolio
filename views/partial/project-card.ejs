@@ -1,0 +1,14 @@
+<article class="card">
+  <div class="card-top">
+    <span class="card-emoji" aria-hidden="true"><%= project.emoji %></span>
+    <span class="status"><%= project.status %></span>
+  </div>
+  <h3><%= project.name %></h3>
+  <p class="tagline"><%= project.tagline %></p>
+  <p class="description"><%= project.description %></p>
+  <ul class="tech-list">
+    <% project.tech.forEach(function (t) { %>
+      <li><%= t %></li>
+    <% }); %>
+  </ul>
+</article>
