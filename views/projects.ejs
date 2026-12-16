@@ -1,0 +1,16 @@
+<%- include('partials/header') %>
+
+<section class="section">
+  <h1 class="page-title">My projects</h1>
+  <p class="page-sub">
+    Everything I've been building, with honest status labels —
+    what's live, what's a demo, and what's still in progress.
+  </p>
+  <div class="grid">
+    <% projects.forEach(function (project) { %>
+      <%- include('partials/project-card', { project: project }) %>
+    <% }); %>
+  </div>
+</section>
+
+<%- include('partials/footer') %>

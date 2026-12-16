@@ -1,0 +1,44 @@
+<%- include('partials/header') %>
+
+<section class="section narrow">
+  <h1 class="page-title">About Dax</h1>
+  <p>
+    I'm <strong>Dax</strong>, also called Cristiano, from Kenya. I started learning
+    to code in December 2026 — variables and functions first, using the payment
+    logic from my own app as the example — and I haven't stopped building since.
+  </p>
+  <p>
+    So far I've made <strong><%= projectCount %> projects</strong>: Dax Host, a dark
+    bot-hosting platform; Dax AI, a coding helper; Dax Decrypt, a public
+    encrypt/decrypt tool; my DAX-MD bot; a practice-only forex bot; the Dax
+    Website; a song called "Dax on the Rise"; and this portfolio, rebuilt with
+    Express and EJS.
+  </p>
+  <p>
+    My goal is simple: keep learning, keep shipping, and turn small beginnings
+    into something big. Fifty bob a week is where it starts — not where it ends.
+  </p>
+
+  <h2>🛠️ Skills I'm growing</h2>
+  <ul class="skills">
+    <% skills.forEach(function (skill) { %>
+      <li><%= skill %></li>
+    <% }); %>
+  </ul>
+
+  <h2>🔭 What's next</h2>
+  <ul class="next-list">
+    <li>Real server hosting for Dax Host</li>
+    <li>Linking DAX-MD live on WhatsApp</li>
+    <li>More coding lessons — and teaching what I learn</li>
+    <li>Marketing "Dax on the Rise"</li>
+  </ul>
+
+  <p class="center">
+    <a class="btn btn-primary" href="https://github.com/christianodakunha-cloud" target="_blank" rel="noopener">
+      Find me on GitHub
+    </a>
+  </p>
+</section>
+
+<%- include('partials/footer') %>
